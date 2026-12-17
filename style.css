@@ -8,8 +8,12 @@ html{
     scroll-padding-top: 4rem;
 }
 body{
+    font-family: 'Poppins', Arial, sans-serif;
     background-color: var(--main-theme);
     padding-top: 3.8rem;
+}
+button, input, textarea {
+  font-family: inherit;
 }
 :root{
     --main-theme: #090D0E;
