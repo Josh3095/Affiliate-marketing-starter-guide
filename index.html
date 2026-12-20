@@ -290,53 +290,43 @@
       </span>
       <a class="wa-link" href="https://wa.me/2347040199968" target="_blank">Message me on WhatsApp</a>
    </section>
-   
-   <section id="feedback" class="feedback section-gradient">
-    <h2>How was this for you?</h2>
-  
-    <form
-      id="feedback-form"
-      name="feedback"
-      method="POST"
-      data-netlify="true"
-      netlify-honeypot="bot-field"
-    >
-  
-      <input type="hidden" name="form-name" value="feedback" />
-  
-      <p hidden>
-        <label>Leave this empty: <input name="bot-field" />
-        </label>
-      </p>
-  
-      <input type="hidden" name="reaction" id="reaction" value="" />
-  
-      <div class="reactions" role="group" aria-label="Rate this guide">
-        <button type="button" class="react-btn" data-value="like" aria-pressed="false">
-          👍 Helpful
-        </button>
-        <button type="button" class="react-btn" data-value="dislike" aria-pressed="false">
-          👎 Not helpful
-        </button>
-      </div>
-  
-      <label for="comment">Did the lessons help? Your answer is private. Only I can see it, and I use it to make this page better. (optional)
-      </label>
-      <textarea
-        id="comment"
-        name="comment"
-        rows="4"
-        maxlength="500"
-        placeholder="Type here..."
-      >
-      </textarea>
-  
-      <button type="submit" id="feedback-submit">Send feedback</button>
-  
-      <p id="feedback-status" role="status" aria-live="polite">
-      </p>
-    </form>
+
+<section id="feedback" class="feedback section-gradient">
+  <h2>How was this for you?</h2>
+
+  <form id="feedback-form" action="https://formspree.io/f/xnpvgdyq" method="POST">
+
+    <p hidden>
+      <label>Leave this empty: <input name="_gotcha" /></label>
+    </p>
+
+    <input type="hidden" name="reaction" id="reaction" value="" />
+
+    <div class="reactions" role="group" aria-label="Rate this guide">
+      <button type="button" class="react-btn" data-value="like" aria-pressed="false">
+        👍 Helpful
+      </button>
+      <button type="button" class="react-btn" data-value="dislike" aria-pressed="false">
+        👎 Not helpful
+      </button>
+    </div>
+
+    <label for="comment">Did the lessons help? Your answer is private. Only I can see it, and I use it to make this page better. (optional)
+    </label>
+    <textarea
+      id="comment"
+      name="comment"
+      rows="4"
+      maxlength="500"
+      placeholder="Type here..."
+    ></textarea>
+
+    <button type="submit" id="feedback-submit">Send feedback</button>
+
+    <p id="feedback-status" role="status" aria-live="polite"></p>
+  </form>
  </section>
+ 
    
    <footer>
     <p>
