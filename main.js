@@ -66,10 +66,10 @@ feedbackForm.addEventListener("submit", async (event) => {
  statusText.classList.remove("error");
  
  try {
-  const response = await fetch("/", {
+  const response = await fetch("https://formspree.io/f/xnpvgdyq", {
    method: "POST",
-   headers: { "Content-Type": "application/x-www-form-urlencoded" },
-   body: new URLSearchParams(new FormData(feedbackForm)).toString(),
+   headers: { Accept: "application/json" },
+   body: new FormData(feedbackForm),
   });
   
   if (!response.ok) throw new Error("Request failed");
