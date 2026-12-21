@@ -6,7 +6,7 @@ A free, mobile-first learning page that teaches the basics of affiliate marketin
 
 ![Screenshot of the Affiliate Marketing Starter Guide](site-preview.jpg)
 
-## Why I built it
+Why I built it
 
 Most beginners get confused about what affiliate marketing really is, and many new affiliates don't know how to structure their work or make sales. I wanted a simple way to explain it in plain language that people can listen to on their phone, on mobile data, at their own pace.
 
