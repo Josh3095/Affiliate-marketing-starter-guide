@@ -4,7 +4,7 @@ A free, mobile-first learning page that teaches the basics of affiliate marketin
 
 **Live site:** https://josh3095.github.io/Affiliate-marketing-starter-guide/
 
-![Screenshot of the Affiliate Marketing Starter Guide](screenshot.jpg)
+![Screenshot of the Affiliate Marketing Starter Guide](site-preview.jpg)
 
 ## Why I built it
 
